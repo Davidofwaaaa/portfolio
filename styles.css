@@ -1,0 +1,590 @@
+:root {
+  --row: 70vh;
+  --page: #000;
+  --ink: #fff;
+  --ink-muted: color-mix(in srgb, var(--ink) 50%, transparent);
+  --tint: 60%;
+  --face: "Helvetica Neue", Helvetica, "Liberation Sans", Arial, sans-serif;
+  --mark-hero: min(92vw, 1080px);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--page);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--face);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  line-height: 19px;
+}
+
+button,
+a {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.site {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--page);
+}
+
+.top,
+.directory,
+.contact-line,
+footer {
+  z-index: 3;
+}
+
+.top {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 47px;
+  pointer-events: none;
+}
+
+.mark {
+  position: absolute;
+  left: 11px;
+  top: 3px;
+  width: 44px;
+  height: 44px;
+  opacity: 1;
+  pointer-events: none;
+  background: var(--ink);
+  -webkit-mask: url("assets/flower-mask.png") center / contain no-repeat;
+  mask: url("assets/flower-mask.png") center / contain no-repeat;
+}
+
+.site[data-intro] .nav,
+.site[data-intro] .local,
+.site[data-intro] .gallery-wrap,
+.site[data-intro] footer,
+.site[data-intro] .hud,
+.site[data-intro] .contact-line,
+.site[data-intro] .directory,
+.site[data-intro] .scrim {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.rise-frame {
+  display: none;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 7;
+  pointer-events: none;
+  opacity: 0;
+  background: var(--ink);
+}
+
+.rise-frame.is-flat {
+  -webkit-mask: url("assets/flower-flat-mask.png") center / 100% 100% no-repeat;
+  mask: url("assets/flower-flat-mask.png") center / 100% 100% no-repeat;
+}
+
+.rise-frame.is-mid {
+  -webkit-mask: url("assets/flower-rise-mask.png") center / 100% 100% no-repeat;
+  mask: url("assets/flower-rise-mask.png") center / 100% 100% no-repeat;
+}
+
+.site[data-intro] .rise-frame {
+  display: block;
+}
+
+.site[data-intro] .rise-frame.is-flat {
+  width: calc(var(--mark-hero) * 0.88);
+  height: calc(var(--mark-hero) * 0.115);
+  transform: translate(-50%, -50%) translateY(-10.8%);
+}
+
+.site[data-intro] .rise-frame.is-mid {
+  width: calc(var(--mark-hero) * 0.88);
+  height: calc(var(--mark-hero) * 0.161);
+  transform: translate(-50%, -50%) translateY(-6.1%);
+}
+
+.site[data-intro="flat"] .rise-frame.is-flat,
+.site[data-intro="mid"] .rise-frame.is-mid,
+.site[data-intro="face"] .mark,
+.site[data-intro="flat"] .rise-frame,
+.site[data-intro="mid"] .rise-frame,
+.site[data-intro="face"] .rise-frame {
+  transition: opacity 420ms ease;
+}
+
+.site[data-intro="flat"] .rise-frame.is-flat,
+.site[data-intro="mid"] .rise-frame.is-mid {
+  opacity: 1;
+}
+
+.site[data-intro="enter"] .mark,
+.site[data-intro="flat"] .mark,
+.site[data-intro="mid"] .mark,
+.site[data-intro="face"] .mark,
+.site[data-intro="settle"] .mark,
+.site[data-intro="reveal"] .mark {
+  position: fixed;
+  z-index: 6;
+  object-fit: contain;
+}
+
+.site[data-intro="enter"] .mark,
+.site[data-intro="flat"] .mark,
+.site[data-intro="mid"] .mark {
+  left: 50%;
+  top: 50%;
+  width: var(--mark-hero);
+  height: var(--mark-hero);
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: none;
+}
+
+.site[data-intro="face"] .mark {
+  left: 50%;
+  top: 50%;
+  width: var(--mark-hero);
+  height: var(--mark-hero);
+  opacity: 1;
+  transform: translate(-50%, -50%);
+  transition: opacity 420ms ease;
+}
+
+.site[data-intro="settle"] .mark,
+.site[data-intro="reveal"] .mark {
+  left: 11px;
+  top: 3px;
+  width: 44px;
+  height: 44px;
+  opacity: 1;
+  transform: none;
+  transition:
+    left 1200ms cubic-bezier(0.65, 0, 0.35, 1),
+    top 1200ms cubic-bezier(0.65, 0, 0.35, 1),
+    width 1200ms cubic-bezier(0.65, 0, 0.35, 1),
+    height 1200ms cubic-bezier(0.65, 0, 0.35, 1),
+    opacity 1200ms ease,
+    transform 1200ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.site[data-intro="reveal"] .nav,
+.site[data-intro="reveal"] .local,
+.site[data-intro="reveal"] .gallery-wrap,
+.site[data-intro="reveal"] footer,
+.site[data-intro="reveal"] .hud,
+.site[data-intro="reveal"] .contact-line {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 700ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site[data-intro] .rise-frame {
+    display: none;
+  }
+
+  .site[data-intro] .mark {
+    position: absolute;
+    left: 11px;
+    top: 3px;
+    width: 44px;
+    height: 44px;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .site[data-intro] .nav,
+  .site[data-intro] .local,
+  .site[data-intro] .gallery-wrap,
+  .site[data-intro] footer,
+  .site[data-intro] .hud,
+  .site[data-intro] .contact-line {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+.nav {
+  position: absolute;
+  left: 20.196%;
+  top: 14px;
+  margin: 0;
+  white-space: nowrap;
+  line-height: 19px;
+  pointer-events: auto;
+}
+
+.nav button[aria-current="true"] {
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+.local {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+  margin: 0;
+  line-height: 19px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.gallery-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 44px;
+  bottom: 33px;
+  z-index: 1;
+}
+
+.rail {
+  display: flex;
+  gap: 11px;
+  height: calc(var(--row) + 26px);
+  padding: 0 17px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+.rail.is-dragging {
+  cursor: grabbing;
+}
+
+.project {
+  flex: 0 0 auto;
+  width: calc(var(--w) * var(--row) / 638);
+}
+
+.visual {
+  height: var(--row);
+  display: flex;
+  align-items: center;
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  height: calc(var(--box) * var(--row) / 638);
+  overflow: hidden;
+  background: var(--page);
+  isolation: isolate;
+}
+
+.media > img {
+  position: absolute;
+  max-width: none;
+  width: var(--iw, 100%);
+  height: var(--ih, 100%);
+  left: var(--il, 0);
+  top: var(--it, 0);
+}
+
+.media.is-cover > img {
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+}
+
+.media > video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  max-width: none;
+  object-fit: cover;
+}
+
+.media.is-screen > img,
+.media.is-screen > video {
+  mix-blend-mode: screen;
+}
+
+.media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--ink);
+  mix-blend-mode: hard-light;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 280ms ease;
+}
+
+.media:hover::before {
+  opacity: var(--tint);
+}
+
+.media.is-dim::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 24, 24, 0.3);
+  pointer-events: none;
+}
+
+.motion {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-muted);
+  font-size: 17px;
+  line-height: 19px;
+}
+
+.card {
+  position: absolute;
+  left: 49.12%;
+  top: 75.42%;
+  width: 47.43%;
+  height: 21.87%;
+  background: #fff;
+  color: #000;
+  z-index: 1;
+  font-family: "Liberation Mono", "Courier New", monospace;
+  font-weight: 400;
+  font-size: calc(10.743px * var(--row) / 638);
+  line-height: calc(11.447px * var(--row) / 638);
+  letter-spacing: -0.02em;
+}
+
+.card p {
+  position: absolute;
+  left: 4.1%;
+  top: 5.68%;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card .card-mark {
+  position: absolute;
+  left: 5.02%;
+  top: 78.12%;
+  width: 89.01%;
+  height: 15.59%;
+  max-width: none;
+}
+
+.caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 5px;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.caption p {
+  margin: 0;
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+.year {
+  flex: none;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(23, 17, 17, 0.6);
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 280ms ease, visibility 280ms ease;
+}
+
+.directory {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 280ms ease, visibility 280ms ease;
+}
+
+.site[data-cv="open"] .scrim,
+.site[data-cv="open"] .directory {
+  opacity: 1;
+  visibility: visible;
+}
+
+.site[data-cv="open"] .col {
+  pointer-events: auto;
+}
+
+.col {
+  position: absolute;
+  top: 15px;
+  margin: 0;
+  letter-spacing: -0.01em;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.col h2 {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: 18px;
+}
+
+.col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.clients {
+  left: 45.25%;
+}
+
+.collaborators {
+  left: 60.3%;
+}
+
+.features {
+  left: 75.46%;
+}
+
+.contact-line {
+  display: none;
+  position: absolute;
+  left: 20.196%;
+  top: 40px;
+  margin: 0;
+  z-index: 3;
+}
+
+.site[data-view="contact"] .contact-line {
+  display: block;
+}
+
+footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 33px;
+}
+
+.social,
+.bio {
+  position: absolute;
+  top: 0;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.social {
+  left: 18px;
+  line-height: 18.4px;
+}
+
+.bio {
+  left: 20.196%;
+  right: 18px;
+  color: var(--ink-muted);
+  letter-spacing: -0.01em;
+  line-height: 19px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud {
+  position: absolute;
+  top: 44px;
+  right: 16px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1px;
+  margin: 0;
+  padding: 6px 8px;
+  background: #000;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
+  color: #fff;
+  font-family: "Helvetica Neue", Helvetica, "Liberation Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: -0.02em;
+}
+
+.hud[hidden] {
+  display: none !important;
+}
+
+.hud button {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 132px;
+  color: #fff;
+  text-align: left;
+}
+
+.hud button:hover .hud-value,
+.hud button:focus-visible .hud-value {
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+.hud-value {
+  text-align: right;
+}
