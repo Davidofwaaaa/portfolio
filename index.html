@@ -7,17 +7,12 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="site" data-view="projects" data-intro="enter">
+    <div class="site" data-intro="play">
+      <video class="intro" src="assets/intro.webm" muted playsinline preload="auto"></video>
       <header class="top">
-        <div class="mark" role="img" aria-label=""></div>
-        <div class="rise-frame is-flat"></div>
-        <div class="rise-frame is-mid"></div>
-        <nav class="nav" aria-label="Primary">
-          <button type="button" data-view="projects" aria-current="true">projects</button><span class="comma">, </span
-          ><button type="button" data-view="contact">contact</button><span class="comma">, </span
-          ><button type="button" data-view="cv" aria-expanded="false">curriculum vitae</button>
-        </nav>
-        <p class="local" id="local">Brussels, BE <time>00:00:00</time></p>
+        <img class="mark" src="assets/flower.png" alt="" />
+        <div class="nav"><span class="work">Work</span><button type="button" class="info" aria-expanded="false">Info</button></div>
+        <p class="local" id="local">Brussels, BE <time>00:11:12</time></p>
       </header>
 
       <div class="gallery-wrap">
@@ -36,7 +31,7 @@
 
           <article class="project" style="--w: 507; --box: 634">
             <div class="visual">
-              <div class="media">
+              <div class="media is-screen is-dim">
                 <video src="assets/komono.mp4" autoplay muted loop playsinline preload="auto" aria-label="KOMONO, campaign identity"></video>
               </div>
             </div>
@@ -99,7 +94,7 @@
             </div>
             <div class="caption">
               <p><span>Kalei, </span><span class="muted">Merch</span></p>
-              <p class="year">2025</p>
+              <p class="year">2026</p>
             </div>
           </article>
 
@@ -169,7 +164,7 @@
                 <img src="assets/lars.png" alt="Lars Duchateau, website" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p><span>Lars Duchateau, </span><span class="muted">website</span></p>
               <p class="year">2025</p>
             </div>
@@ -181,7 +176,7 @@
                 <img src="assets/vormen.png" alt="Vormen, art direction" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p><span>Vormen, </span><span class="muted">art direction</span></p>
               <p class="year">2025</p>
             </div>
@@ -193,7 +188,7 @@
                 <img src="assets/oriana.png" alt="Oriana Ikomo, EP design" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p><span>Oriana Ikomo, </span><span class="muted">EP design</span></p>
               <p class="year">2022</p>
             </div>
@@ -205,7 +200,7 @@
                 <img src="assets/hockney.png" alt="Hockney By Bike, book design" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p>Hockney By Bike, book design</p>
               <p class="year">2022</p>
             </div>
@@ -217,7 +212,7 @@
                 <img src="assets/macreidex.png" alt="Macreidex, book design" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p>Macreidex, book design</p>
               <p class="year">2021</p>
             </div>
@@ -229,7 +224,7 @@
                 <img src="assets/designers.png" alt="Designers in Residence Kortrijk, motion design" />
               </div>
             </div>
-            <div class="caption">
+            <div class="caption is-lg">
               <p><span>Designers in Residence Kortrijk, </span><span class="muted">motion design</span></p>
               <p class="year">2021</p>
             </div>
@@ -237,62 +232,65 @@
         </div>
       </div>
 
-      <div class="scrim" id="scrim"></div>
-
-      <aside class="directory" id="directory" aria-label="Curriculum vitae">
-        <section class="col clients">
-          <h2>clients,</h2>
-          <ul>
-            <li>KVS</li>
-            <li>KOMONO</li>
-            <li>Club Maté</li>
-            <li>Komiyama Books</li>
-            <li>Shelter</li>
-            <li>Vormen</li>
-            <li>Moodfamily</li>
-            <li>Wintercircus</li>
-            <li>Arnaud Eubelen</li>
-            <li>Lars Duchateau</li>
-          </ul>
-        </section>
-        <section class="col collaborators">
-          <h2>colaborators,</h2>
-          <ul>
-            <li>David Rudnick</li>
-            <li>Mutant</li>
-            <li>TBWA</li>
-            <li>Air</li>
-            <li>Kwin</li>
-            <li>Coast</li>
-            <li>Base Design</li>
-          </ul>
+      <div class="scrim"></div>
+      <aside class="directory" id="directory" aria-label="Info">
+        <section class="col experience">
+          <div class="info-block" style="--d: 0ms">
+            <h2>Experience</h2>
+            <ul>
+              <li>terrain</li>
+              <li>Mutant</li>
+              <li>Coast</li>
+              <li>Base Design</li>
+            </ul>
+          </div>
+          <div class="info-block" style="--d: 45ms">
+            <h2 class="later">Selected clients</h2>
+            <ul>
+              <li>KVS</li>
+              <li>KOMONO</li>
+              <li>Club Maté</li>
+              <li>Komiyama Books</li>
+              <li>Shelter</li>
+              <li>Vormen</li>
+              <li>Moodfamily</li>
+              <li>Arnaud Eubelen</li>
+            </ul>
+          </div>
         </section>
         <section class="col features">
-          <h2>features,</h2>
-          <ul>
-            <li>6tm magazine</li>
-            <li>rawartstudio</li>
-            <li>helvetica poster</li>
-            <li>adressmagazine</li>
-            <li>helveticaposter</li>
-            <li>rawartstudio</li>
-            <li>projektmono</li>
-          </ul>
+          <div class="info-block" style="--d: 90ms">
+            <h2>Features</h2>
+            <ul>
+              <li>6TM Magazine</li>
+              <li>Rawartstudio</li>
+              <li>Helvetica Poster</li>
+              <li>Adressmagazine</li>
+              <li>Helvetica Poster</li>
+              <li>Rawartstudio</li>
+              <li>Projektmono</li>
+            </ul>
+          </div>
+        </section>
+        <section class="col lectures">
+          <div class="info-block" style="--d: 135ms">
+            <h2>Lectures</h2>
+            <p>Motion In Branding, 3BA Visual Design, Luca School of Arts</p>
+            <p class="lecture-year">2026</p>
+          </div>
         </section>
       </aside>
 
-      <p class="contact-line" id="contact-line">[Contact]</p>
-
       <aside class="hud" id="hud" aria-label="Style options. Press h to hide.">
-        <button type="button" data-cycle="color">color <span class="hud-value" data-value="color">white</span></button>
-        <button type="button" data-cycle="face">type <span class="hud-value" data-value="face">helvetica</span></button>
-        <button type="button" data-cycle="grid">grid <span class="hud-value" data-value="grid">70</span></button>
-        <button type="button" data-cycle="opacity">opacity <span class="hud-value" data-value="opacity">60%</span></button>
-        <button type="button" data-cycle="mode">mode <span class="hud-value" data-value="mode">dark</span></button>
+        <button type="button" data-cycle="color">color <span data-value="color">white</span></button>
+        <button type="button" data-cycle="face">type <span data-value="face">helvetica</span></button>
+        <button type="button" data-cycle="grid">grid <span data-value="grid">63</span></button>
+        <button type="button" data-cycle="mode">mode <span data-value="mode">dark</span></button>
+        <button type="button" data-cycle="info">info <span data-value="info">rose</span></button>
       </aside>
 
       <footer>
-        <p class="social">instagram, linkedin</p>
+        <p class="social"><a href="mailto:hello@davidadeyemo.be">Mail</a>, <a href="https://www.instagram.com/davidadeyemo" target="_blank" rel="noreferrer">Instagram</a>, <a href="https://www.linkedin.com/in/davidadeyemo" target="_blank" rel="noreferrer">Linkedin</a></p>
         <p class="bio">
           Freelance graphic designer and art director based in Brussels, specialised in visual identities. At the intersection of culture, technology, and brand.
         </p>
