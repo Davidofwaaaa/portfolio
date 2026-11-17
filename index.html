@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>David Adeyemo</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=8" />
   </head>
   <body>
     <div class="site" data-intro="play">
-      <video class="intro" src="assets/intro.webm" muted playsinline preload="auto"></video>
+      <video class="intro" src="assets/intro.webm?v=comp3" muted playsinline preload="auto"></video>
       <header class="top">
         <img class="mark" src="assets/flower.png" alt="" />
         <div class="nav"><span class="work">Work</span><button type="button" class="info" aria-expanded="false">Info</button></div>
@@ -273,7 +273,7 @@
           </div>
         </section>
         <section class="col lectures">
-          <div class="info-block" style="--d: 135ms">
+          <div class="info-block lecture-line" style="--d: 135ms">
             <h2>Lectures</h2>
             <p>Motion In Branding, 3BA Visual Design, Luca School of Arts</p>
             <p class="lecture-year">2026</p>
@@ -282,11 +282,123 @@
       </aside>
 
       <aside class="hud" id="hud" aria-label="Style options. Press h to hide.">
-        <button type="button" data-cycle="color">color <span data-value="color">white</span></button>
-        <button type="button" data-cycle="face">type <span data-value="face">helvetica</span></button>
-        <button type="button" data-cycle="grid">grid <span data-value="grid">63</span></button>
-        <button type="button" data-cycle="mode">mode <span data-value="mode">dark</span></button>
-        <button type="button" data-cycle="info">info <span data-value="info">rose</span></button>
+        <p class="hud-kicker">Settings</p>
+        <div class="tile">
+          <span class="tile-name">Presets</span>
+          <span class="preset-save">
+            <input type="text" id="preset-name" placeholder="Name" maxlength="40" />
+            <button type="button" id="preset-save">Save</button>
+          </span>
+          <div id="preset-list"></div>
+          <button type="button" id="preset-reset">Reset</button>
+        </div>
+        <p class="hud-group">Type</p>
+        <label class="tile">
+          <span class="tile-name">Type size <b data-value="scale">100%</b></span>
+          <input type="range" min="60" max="160" value="100" data-default="100" data-setting="scale" />
+        </label>
+        <div class="tile">
+          <span class="tile-name">Typeface <b data-value="face">helvetica</b></span>
+          <button type="button" class="choice is-on" data-face="helvetica">Helvetica</button>
+          <button type="button" class="choice" data-face="times">Times</button>
+          <button type="button" class="choice" data-face="georgia">Georgia</button>
+          <button type="button" class="choice" data-face="mono">Mono</button>
+        </div>
+        <label class="tile">
+          <span class="tile-name">Type color <b data-value="ink">#ffffff</b></span>
+          <input type="color" value="#ffffff" data-default="#ffffff" data-setting="ink" />
+        </label>
+        <div class="tile">
+          <span class="tile-name">Mode <b data-value="mode">dark</b></span>
+          <button type="button" class="choice is-on" data-mode="dark">Dark</button>
+          <button type="button" class="choice" data-mode="light">Light</button>
+        </div>
+        <label class="tile">
+          <span class="tile-name">Image overlay <b data-value="tint">#ff0062</b></span>
+          <input type="color" value="#ff0062" data-default="#ff0062" data-setting="tint" />
+        </label>
+        <label class="tile tile-check">
+          <span class="tile-name">Image overlay</span>
+          <input type="checkbox" data-default="off" data-setting="overlay" />
+        </label>
+        <label class="tile tile-check">
+          <span class="tile-name">Grey title on hover</span>
+          <input type="checkbox" data-default="on" data-setting="titleHover" checked />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Title hover color <b data-value="titleHoverColor">#ffffff</b></span>
+          <input type="color" value="#ffffff" data-default="#ffffff" data-setting="titleHoverColor" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Info overlay <b data-value="info">#ff0062</b></span>
+          <input type="color" value="#ff0062" data-default="#ff0062" data-setting="info" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Info opacity <b data-value="infoOpacity">10%</b></span>
+          <input type="range" min="0" max="100" value="10" data-default="10" data-setting="infoOpacity" />
+        </label>
+        <p class="hud-group">Page</p>
+        <label class="tile">
+          <span class="tile-name">Margin <b data-value="pageInset">22px</b></span>
+          <input type="range" min="0" max="80" value="22" data-default="22" data-setting="pageInset" />
+        </label>
+        <p class="hud-group">Images</p>
+        <label class="tile">
+          <span class="tile-name">Strip height <b data-value="strip">63vh</b></span>
+          <input type="range" min="40" max="90" value="63" data-default="63" data-setting="strip" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Below logo <b data-value="stripTop">12px</b></span>
+          <input type="range" min="0" max="120" value="12" data-default="12" data-setting="stripTop" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Between images <b data-value="gapImages">11px</b></span>
+          <input type="range" min="0" max="80" value="11" data-default="11" data-setting="gapImages" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Caption below <b data-value="gapCaption">5px</b></span>
+          <input type="range" min="0" max="48" value="5" data-default="5" data-setting="gapCaption" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Caption gap <b data-value="gapCaptionX">12px</b></span>
+          <input type="range" min="0" max="80" value="12" data-default="12" data-setting="gapCaptionX" />
+        </label>
+        <p class="hud-group">Text</p>
+        <label class="tile">
+          <span class="tile-name">Work left <b data-value="navLeft">443px</b></span>
+          <input type="range" min="0" max="900" value="443" data-default="443" data-setting="navLeft" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Bio left <b data-value="bioLeft">443px</b></span>
+          <input type="range" min="0" max="900" value="443" data-default="443" data-setting="bioLeft" />
+        </label>
+        <p class="hud-group">Info</p>
+        <label class="tile">
+          <span class="tile-name">Info top <b data-value="infoTop">22px</b></span>
+          <input type="range" min="0" max="200" value="22" data-default="22" data-setting="infoTop" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">List gap <b data-value="listGap">3px</b></span>
+          <input type="range" min="0" max="40" value="3" data-default="3" data-setting="listGap" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Clients gap <b data-value="clientsGap">16px</b></span>
+          <input type="range" min="0" max="80" value="16" data-default="16" data-setting="clientsGap" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Experience <b data-value="colExperience">613px</b></span>
+          <input type="range" min="200" max="1200" value="613" data-default="613" data-setting="colExperience" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Features <b data-value="colFeatures">783px</b></span>
+          <input type="range" min="200" max="1400" value="783" data-default="783" data-setting="colFeatures" />
+        </label>
+        <label class="tile">
+          <span class="tile-name">Lectures <b data-value="colLectures">953px</b></span>
+          <input type="range" min="200" max="1500" value="953" data-default="953" data-setting="colLectures" />
+        </label>
+        <p class="hud-readout" id="hud-readout"></p>
+        <button type="button" id="preset-copy">Copy values</button>
       </aside>
 
       <footer>
@@ -296,6 +408,6 @@
         </p>
       </footer>
     </div>
-    <script src="main.js"></script>
+    <script src="main.js?v=8"></script>
   </body>
 </html>

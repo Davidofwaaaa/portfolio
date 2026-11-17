@@ -112,62 +112,245 @@ function endDrag(event) {
 rail.addEventListener("pointerup", endDrag);
 rail.addEventListener("pointercancel", endDrag);
 
-const cycles = {
-  color: [
-    { label: "white", value: "#ffffff" },
-    { label: "#ff0062", value: "#ff0062" },
-    { label: "#ff0055", value: "#ff0055" },
-  ],
-  face: [
-    { label: "helvetica", value: '"Helvetica Neue", Helvetica, "Liberation Sans", Arial, sans-serif' },
-    { label: "times", value: '"Times New Roman", Times, serif' },
-    { label: "georgia", value: 'Georgia, "Times New Roman", serif' },
-    { label: "mono", value: '"Courier New", Courier, monospace' },
-  ],
-  grid: ["50", "56", "63", "70", "78"],
-  mode: ["dark", "light"],
-  info: ["rose", "dark", "black", "white"],
+const faces = {
+  helvetica: '"Helvetica Neue", Helvetica, "Liberation Sans", Arial, sans-serif',
+  times: '"Times New Roman", Times, serif',
+  georgia: 'Georgia, "Times New Roman", serif',
+  mono: '"Courier New", Courier, monospace',
 };
 
-const infoStyles = {
-  rose: ["rgba(255, 0, 98, 0.1)", "15px"],
-  dark: ["rgba(0, 0, 0, 0.62)", "16px"],
-  black: ["#000000", "0px"],
-  white: ["rgba(255, 255, 255, 0.9)", "12px"],
-};
+const field = (name) => document.querySelector(`[data-setting="${name}"]`);
 
-const cycleIndex = { color: 0, face: 0, grid: 2, mode: 0, info: 0 };
-
-function applyCycles() {
-  const color = cycles.color[cycleIndex.color];
-  const light = cycles.mode[cycleIndex.mode] === "light";
-  const ink = light && color.value === "#ffffff" ? "#141414" : color.value;
-  const root = document.documentElement;
-  root.style.setProperty("--ink", ink);
-  root.style.setProperty("--face", cycles.face[cycleIndex.face].value);
-  root.style.setProperty("--row", `${cycles.grid[cycleIndex.grid]}vh`);
-  root.style.setProperty("--page", light ? "#ffffff" : "#000000");
-  site.dataset.mode = cycles.mode[cycleIndex.mode];
-  const [bg, blur] = infoStyles[cycles.info[cycleIndex.info]];
-  root.style.setProperty("--info-bg", bg);
-  root.style.setProperty("--info-blur", blur);
-  document.querySelector('[data-value="color"]').textContent = light && color.value === "#ffffff" ? "black" : color.label;
-  document.querySelector('[data-value="face"]').textContent = cycles.face[cycleIndex.face].label;
-  document.querySelector('[data-value="grid"]').textContent = cycles.grid[cycleIndex.grid];
-  document.querySelector('[data-value="mode"]').textContent = cycles.mode[cycleIndex.mode];
-  document.querySelector('[data-value="info"]').textContent = cycles.info[cycleIndex.info];
+function readControl(input) {
+  return input.type === "checkbox" ? (input.checked ? "on" : "off") : input.value;
 }
 
-applyCycles();
+function writeControl(input, value) {
+  if (input.type === "checkbox") input.checked = value === "on";
+  else input.value = value;
+}
 
-document.querySelectorAll("[data-cycle]").forEach((button) => {
+const pxSettings = {
+  pageInset: "--page-inset",
+  stripTop: "--strip-top",
+  gapImages: "--gap-images",
+  gapCaption: "--gap-caption",
+  gapCaptionX: "--gap-caption-x",
+  navLeft: "--nav-left",
+  bioLeft: "--bio-left",
+  infoTop: "--info-top",
+  listGap: "--list-gap",
+  clientsGap: "--clients-gap",
+  colExperience: "--col-experience",
+  colFeatures: "--col-features",
+  colLectures: "--col-lectures",
+};
+
+const PRESETS_KEY = "folio-presets";
+
+function rgba(hex, alpha) {
+  const raw = hex.replace("#", "");
+  const full = raw.length === 3 ? raw.split("").map((c) => c + c).join("") : raw;
+  const n = Number.parseInt(full, 16);
+  return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alpha})`;
+}
+
+function isLight(hex) {
+  const n = Number.parseInt(hex.replace("#", ""), 16);
+  const r = (n >> 16) & 255;
+  const g = (n >> 8) & 255;
+  const b = n & 255;
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 160;
+}
+
+function readoutText() {
+  const face = document.querySelector(".choice.is-on").dataset.face;
+  const lines = [
+    `type ${field("scale").value}%`,
+    `face ${face}`,
+    `type color ${field("ink").value}`,
+    `mode ${document.querySelector(".choice[data-mode].is-on").dataset.mode}`,
+    `overlay ${field("overlay").checked ? "on" : "off"} ${field("tint").value}`,
+    `title hover ${field("titleHover").checked ? field("titleHoverColor").value : "off"}`,
+    `info ${field("info").value} ${field("infoOpacity").value}%`,
+    `strip ${field("strip").value}vh`,
+  ];
+  for (const name of Object.keys(pxSettings)) {
+    lines.push(`${name} ${field(name).value}px`);
+  }
+  return lines.join("\n");
+}
+
+function applySettings() {
+  const scale = Number(field("scale").value);
+  const strip = Number(field("strip").value);
+  const pickedInk = field("ink").value;
+  const tint = field("tint").value;
+  const info = field("info").value;
+  const infoOpacity = Number(field("infoOpacity").value);
+  const face = document.querySelector(".choice[data-face].is-on").dataset.face;
+  const mode = document.querySelector(".choice[data-mode].is-on").dataset.mode;
+  const light = mode === "light";
+  const ink = light && pickedInk.toLowerCase() === "#ffffff" ? "#141414" : pickedInk;
+  const titleColor = field("titleHoverColor").value;
+  const titleHover = field("titleHover").checked
+    ? light && titleColor.toLowerCase() === "#ffffff"
+      ? "#141414"
+      : titleColor
+    : "var(--ink-muted)";
+  const root = document.documentElement;
+  root.style.setProperty("--ui", String(scale / 100));
+  root.style.setProperty("--row", `${strip}vh`);
+  root.style.setProperty("--ink", ink);
+  root.style.setProperty("--page", light ? "#ffffff" : "#000000");
+  root.style.setProperty("--tint", tint);
+  root.style.setProperty("--overlay", field("overlay").checked ? "0.82" : "0");
+  root.style.setProperty("--title-hover", titleHover);
+  root.style.setProperty("--info-bg", rgba(info, infoOpacity / 100));
+  root.style.setProperty("--info-blur", infoOpacity >= 95 ? "0px" : "15px");
+  root.style.setProperty("--face", faces[face]);
+  for (const [name, variable] of Object.entries(pxSettings)) {
+    root.style.setProperty(variable, `${field(name).value}px`);
+    document.querySelector(`[data-value="${name}"]`).textContent = `${field(name).value}px`;
+  }
+  root.style.colorScheme = light ? "light" : "dark";
+  site.dataset.mode = mode;
+  document.querySelector('[data-value="scale"]').textContent = `${scale}%`;
+  document.querySelector('[data-value="strip"]').textContent = `${strip}vh`;
+  document.querySelector('[data-value="ink"]').textContent = pickedInk;
+  document.querySelector('[data-value="mode"]').textContent = mode;
+  document.querySelector('[data-value="tint"]').textContent = tint;
+  document.querySelector('[data-value="titleHoverColor"]').textContent = field("titleHoverColor").value;
+  document.querySelector('[data-value="info"]').textContent = info;
+  document.querySelector('[data-value="infoOpacity"]').textContent = `${infoOpacity}%`;
+  document.querySelector('[data-value="face"]').textContent = face;
+  document.getElementById("hud-readout").textContent = readoutText();
+}
+
+function readPresets() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(PRESETS_KEY) || "[]");
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function snapshot() {
+  const values = {};
+  document.querySelectorAll("[data-setting]").forEach((input) => {
+    values[input.dataset.setting] = readControl(input);
+  });
+  values.face = document.querySelector(".choice[data-face].is-on").dataset.face;
+  values.mode = document.querySelector(".choice[data-mode].is-on").dataset.mode;
+  return values;
+}
+
+function applySnapshot(values) {
+  document.querySelectorAll("[data-setting]").forEach((input) => {
+    if (values[input.dataset.setting] != null) writeControl(input, values[input.dataset.setting]);
+  });
+  if (values.face) {
+    document.querySelectorAll(".choice[data-face]").forEach((item) => {
+      item.classList.toggle("is-on", item.dataset.face === values.face);
+    });
+  }
+  const mode = values.mode || (typeof values.page === "string" && isLight(values.page) ? "light" : values.page ? "dark" : "");
+  if (mode) {
+    document.querySelectorAll(".choice[data-mode]").forEach((item) => {
+      item.classList.toggle("is-on", item.dataset.mode === mode);
+    });
+  }
+  applySettings();
+}
+
+function renderPresets() {
+  const list = document.getElementById("preset-list");
+  list.replaceChildren();
+  for (const preset of readPresets()) {
+    const row = document.createElement("div");
+    row.className = "preset";
+    const load = document.createElement("button");
+    load.type = "button";
+    load.className = "preset";
+    const label = document.createElement("span");
+    label.textContent = preset.name;
+    load.append(label);
+    load.addEventListener("click", () => applySnapshot(preset.values));
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "preset-delete";
+    remove.textContent = "Delete";
+    remove.addEventListener("click", () => {
+      writePresets(readPresets().filter((item) => item.name !== preset.name));
+    });
+    row.append(load, remove);
+    list.append(row);
+  }
+}
+
+function writePresets(presets) {
+  localStorage.setItem(PRESETS_KEY, JSON.stringify(presets));
+  renderPresets();
+}
+
+applySettings();
+
+document.querySelectorAll("[data-setting]").forEach((input) => {
+  input.addEventListener("input", applySettings);
+  input.addEventListener("change", applySettings);
+});
+
+document.querySelectorAll(".choice[data-face]").forEach((button) => {
   button.addEventListener("click", () => {
-    const key = button.dataset.cycle;
-    const list = cycles[key];
-    cycleIndex[key] = (cycleIndex[key] + 1) % list.length;
-    applyCycles();
+    document.querySelectorAll(".choice[data-face]").forEach((item) => item.classList.toggle("is-on", item === button));
+    applySettings();
   });
 });
+
+document.querySelectorAll(".choice[data-mode]").forEach((button) => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".choice[data-mode]").forEach((item) => item.classList.toggle("is-on", item === button));
+    applySettings();
+  });
+});
+
+document.getElementById("preset-save").addEventListener("click", () => {
+  const name = document.getElementById("preset-name").value.trim();
+  if (!name) return;
+  const next = readPresets().filter((item) => item.name !== name);
+  next.push({ name, values: snapshot() });
+  writePresets(next);
+  document.getElementById("preset-name").value = "";
+});
+
+document.getElementById("preset-reset").addEventListener("click", () => {
+  document.querySelectorAll("[data-setting]").forEach((input) => {
+    writeControl(input, input.dataset.default);
+  });
+  document.querySelectorAll(".choice[data-face]").forEach((item) => {
+    item.classList.toggle("is-on", item.dataset.face === "helvetica");
+  });
+  document.querySelectorAll(".choice[data-mode]").forEach((item) => {
+    item.classList.toggle("is-on", item.dataset.mode === "dark");
+  });
+  applySettings();
+});
+
+document.getElementById("preset-copy").addEventListener("click", async () => {
+  const text = readoutText();
+  try {
+    await navigator.clipboard.writeText(text);
+    document.getElementById("preset-copy").textContent = "Copied";
+  } catch {
+    document.getElementById("preset-copy").textContent = "Copy failed";
+  }
+  window.setTimeout(() => {
+    document.getElementById("preset-copy").textContent = "Copy values";
+  }, 1200);
+});
+
+renderPresets();
 
 window.addEventListener("keydown", (event) => {
   if (event.key !== "h" && event.key !== "H") return;
