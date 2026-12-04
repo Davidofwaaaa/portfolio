@@ -1,0 +1,735 @@
+{
+  "kvs": {
+    "title": "KVS",
+    "role": "Visual Identity",
+    "year": "2026",
+    "indexYear": "2026",
+    "creditText": "KVS, Visual Identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/kvs/thumb.png",
+      "alt": "KVS Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/kvs/thumb.png",
+        "alt": "KVS hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "moodfamily": {
+    "title": "Moodfamily",
+    "role": "visual identity",
+    "year": "2024",
+    "indexYear": "2024",
+    "creditText": "Moodfamily, visual identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/moodfamily/thumb-figma.jpg",
+      "alt": "Moodfamily Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/moodfamily/thumb-figma.jpg",
+        "alt": "Moodfamily hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "komono": {
+    "title": "KOMONO",
+    "role": "campaign identity",
+    "year": "2025",
+    "indexYear": "2025",
+    "creditText": "KOMONO, campaign identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "video",
+      "src": "assets/projects/komono/thumb-figma.mp4",
+      "alt": "KOMONO Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/projects/komono/thumb-figma.mp4",
+        "alt": "KOMONO hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "scope": {
+    "title": "SCOPE: Yosuke Onishi",
+    "role": "Book design",
+    "year": "2026",
+    "indexYear": "2026",
+    "creditText": "SCOPE: Yosuke Onishi, Book design",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/scope/thumb-onishi.png",
+      "alt": "SCOPE: Yosuke Onishi Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/scope/thumb-onishi.png",
+        "alt": "SCOPE: Yosuke Onishi hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "komorebi": {
+    "title": "Komorebi",
+    "role": "Visual Identity",
+    "year": "2026",
+    "indexYear": "2026",
+    "creditText": "Komorebi, Visual Identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/komorebi/thumb-figma.jpg",
+      "alt": "Komorebi Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/komorebi/thumb-figma.jpg",
+        "alt": "Komorebi hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "club-mate": {
+    "title": "Club Mate",
+    "role": "Merch",
+    "year": "2026",
+    "indexYear": "2026",
+    "creditText": "Club Mate, Merch",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "video",
+      "src": "assets/projects/club-mate/thumb-figma.mov",
+      "alt": "Club Mate Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/projects/club-mate/thumb-figma.mov",
+        "alt": "Club Mate hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "kalei": {
+    "title": "Kalei",
+    "role": "Merch",
+    "year": "2025",
+    "indexYear": "2025",
+    "creditText": "Kalei, Merch",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/kalei/thumb-figma.png",
+      "alt": "Kalei Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/kalei/thumb-figma.png",
+        "alt": "Kalei hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "mesence": {
+    "title": "Mesence",
+    "role": "visual identity",
+    "year": "2025",
+    "indexYear": "2025",
+    "creditText": "Mesence, visual identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/mesence/thumb-figma.png",
+      "alt": "Mesence Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/mesence/thumb-figma.png",
+        "alt": "Mesence hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "priscilla": {
+    "title": "Priscilla Nollé",
+    "role": "Webdesign",
+    "year": "2025",
+    "indexYear": "2025",
+    "creditText": "Priscilla Nollé, Webdesign",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/priscilla/thumb-figma.png",
+      "alt": "Priscilla Nollé Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/priscilla/thumb-figma.png",
+        "alt": "Priscilla Nollé hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "shelter": {
+    "title": "Shelter",
+    "role": "visual identity",
+    "year": "ongoing",
+    "indexYear": "2024",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/shelter",
+    "creditText": "Shelter, visual identity",
+    "collaborators": [],
+    "statementHtml": "<a href=\"https://www.instagram.com/welcometoshelter/\" target=\"_blank\" rel=\"noreferrer\">Shelter</a> is an independent multibrand store and community based in Ghent, Belgium. Over the years, as their in-house graphic designer, I create all of the digital content and printed matter ranging from newsletters to posters displayed in the streets of Ghent. Serving as a graphic playground where there aren't too many rules, Shelter allows me to experiment and grow together with them. \"A Shelter from the busy high street and the fast pace of life, here we allow you to take your time.\" This quote birthed the branding approach, playing with the notion of sheltering elements, and stands as the guiding principle behind the creative direction.",
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/hero.jpg",
+        "alt": "Shelter visual identity hero render with stickers",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/01-stickers.png",
+        "alt": "Shelter illustrated sticker sheet",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/02-poster1.jpg",
+        "alt": "Shelter printed poster 1",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/03-story1.jpg",
+        "alt": "Shelter social story graphic",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/04-window.jpg",
+        "alt": "Shelter storefront window lettering",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/05-poster2.jpg",
+        "alt": "Shelter printed poster 2",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/06-poster3.jpg",
+        "alt": "Shelter printed poster 3",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/shelter/07-giveaway.mp4",
+        "alt": "Shelter giveaway motion video",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/08-sandwichboard.jpg",
+        "alt": "Shelter street sandwich board sign",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/09-businesscards.jpg",
+        "alt": "Shelter printed business cards",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/shelter/10-video-window.mp4",
+        "alt": "Shelter storefront window animation",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/shelter/11-web-story.mp4",
+        "alt": "Shelter vertical web story animation",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/shelter/12-poster4.jpg",
+        "alt": "Shelter printed poster 4",
+        "layoutHint": "2-column-right"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/shelter/thumb-figma.png",
+      "alt": "Shelter Works thumbnail"
+    }
+  },
+  "petit-pain": {
+    "title": "Petit Pain",
+    "role": "Visual Identity",
+    "year": "2024",
+    "indexYear": "2024",
+    "creditText": "Petit Pain, Visual Identity",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/petit-pain/thumb-figma.png",
+      "alt": "Petit Pain Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/petit-pain/thumb-figma.png",
+        "alt": "Petit Pain hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "arnaud": {
+    "title": "Arnaud Eubelen",
+    "role": "Webdesign",
+    "year": "2025",
+    "indexYear": "2025",
+    "creditText": "Arnaud Eubelen, Webdesign",
+    "collaborators": [],
+    "statementHtml": "",
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/arnaud/thumb-figma.png",
+      "alt": "Arnaud Eubelen Works thumbnail"
+    },
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/arnaud/thumb-figma.png",
+        "alt": "Arnaud Eubelen hero",
+        "layoutHint": "hero"
+      }
+    ]
+  },
+  "lars": {
+    "title": "Lars Duchateau",
+    "role": "webdesign and development",
+    "year": "2024",
+    "indexYear": "2025",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/lars-duchateau",
+    "creditText": "Lars Duchateau, webdesign and development",
+    "collaborators": [
+      {
+        "name": "Lars Duchateau",
+        "role": "Client / Photographer",
+        "url": "https://www.instagram.com/larsduchateau/"
+      }
+    ],
+    "statementHtml": "<a href=\"https://www.instagram.com/larsduchateau/\" target=\"_blank\" rel=\"noreferrer\">Lars Duchateau</a>, a Belgian-based artist, uses photography to express how he sees the world around him. His perspective translates a distinct purity in each image, achieved by embracing and emphasizing the conspicuousness of the object or scenario. This philosophy extends to his <a href=\"https://www.larsduchateau.com/\" target=\"_blank\" rel=\"noreferrer\">website</a>, where the design embodies a radical purity in both operation and aesthetics. By stripping away distractions, the site ensures that the image remains the pivotal element at all times, mirroring Lars’s artistic approach.",
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/projects/lars/hero.mp4",
+        "alt": "Lars Duchateau website hero screen recording",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/01-webmobile.jpg",
+        "alt": "Lars Duchateau mobile website views",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/02-lim-1.jpg",
+        "alt": "Lars Duchateau website LIM series view 1",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/03-lim-2.jpg",
+        "alt": "Lars Duchateau website LIM series view 2",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/lars/04-webrec.mp4",
+        "alt": "Lars Duchateau desktop website interaction recording",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/05-lim-5.jpg",
+        "alt": "Lars Duchateau website LIM series view 5",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/06-vormen.jpg",
+        "alt": "Lars Duchateau website Vormen series view",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/07-lim-4.jpg",
+        "alt": "Lars Duchateau website LIM series view 4",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/lars/08-looming.jpg",
+        "alt": "Lars Duchateau website Looming series view",
+        "layoutHint": "full-width"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/lars/thumb-figma.png",
+      "alt": "Lars Duchateau Works thumbnail"
+    }
+  },
+  "vormen": {
+    "title": "Vormen",
+    "role": "art direction and strategy",
+    "year": "2024",
+    "indexYear": "2025",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/vormen",
+    "creditText": "Vormen, art direction and strategy — together with Loïc Meulenberg",
+    "collaborators": [
+      {
+        "name": "Loïc Meulenberg",
+        "role": "Co-scriptwriter, co-producer, cinematographer",
+        "url": "https://www.instagram.com/loicmeulenberg/"
+      },
+      {
+        "name": "Lars Duchateau",
+        "role": "Editorial photography",
+        "url": "https://www.instagram.com/larsduchateau/"
+      }
+    ],
+    "statementHtml": "I was honored to develop the strategy and art direction for \"Vormen: Living Objects,\" co-writing the script and co-producing the campaign with <a href=\"https://www.instagram.com/loicmeulenberg/\" target=\"_blank\" rel=\"noreferrer\">Loïc Meulenberg,</a> a true wizard in all things cinema. Together, we crafted a campaign that challenges the idealized portrayal of furniture by focusing on how Vormen’s open-ended designs naturally integrate into daily life. Instead of static, commercialized objects, the campaign highlights the functional beauty of these forms as they support everyday rituals, zooming in on those particular moments when objects are woven into the fabric of daily life. Through this narrative, we disrupt conventional expectations, creating a memorable and thought-provoking visual story that lingers in the minds of viewers. This project resulted in three campaign videos and social media assets, all filmed by Loïc Meulenberg, with editorial images captured by <a href=\"https://www.instagram.com/larsduchateau/\" target=\"_blank\" rel=\"noreferrer\">Lars Duchateau</a>.",
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/hero.mp4",
+        "alt": "Vormen Living Objects hero campaign film",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/01-mirror-vertical.mp4",
+        "alt": "Vormen mirror vertical campaign video",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/02-bank-vertical.mp4",
+        "alt": "Vormen bench vertical campaign video",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/03-stool-horizontaal.mp4",
+        "alt": "Vormen stool horizontal campaign film",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/04-social-3.mp4",
+        "alt": "Vormen social media video 3",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/vormen/05-stool.jpg",
+        "alt": "Vormen stool editorial photograph",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/vormen/06-bank.jpg",
+        "alt": "Vormen bench editorial photograph",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/07-social-1.mp4",
+        "alt": "Vormen social media video 1",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/vormen/08-social-2.mp4",
+        "alt": "Vormen social media video 2",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/vormen/09-stool-kleren.jpg",
+        "alt": "Vormen stool with clothes editorial photograph",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/vormen/10-mirror.jpg",
+        "alt": "Vormen mirror editorial photograph",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/vormen/11-stool-badkamer.jpg",
+        "alt": "Vormen stool in bathroom editorial photograph",
+        "layoutHint": "2-column-right"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/vormen/thumb-figma.png",
+      "alt": "Vormen Works thumbnail"
+    }
+  },
+  "oriana": {
+    "title": "Oriana Ikomo: The Love I Had",
+    "role": "EP design",
+    "year": "2022",
+    "indexYear": "2022",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/oriana-ikomo-the-love-i-had",
+    "creditText": "Oriana Ikomo: The Love I Had, EP design",
+    "collaborators": [],
+    "statementHtml": "Oriana wraps her neo-soul and R&amp;B vocal lines in a cloak of jazz harmonies and electronic rhythms that have a soft, comforting texture. The result is a unique sound that accompanies her warm voice. She reached out to me to design the cover for her debut EP The love I had. This project is a personal depiction of what love means for her, in all it's beauty and sorrow. The typographical punning and it's interchangeable ryhtms are an embodiment of this love.",
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/oriana/hero.jpg",
+        "alt": "Oriana Ikomo The Love I Had vinyl sleeve hero",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/oriana/01-ep.jpg",
+        "alt": "Oriana Ikomo The Love I Had EP cover artwork",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/oriana/02-socials.jpg",
+        "alt": "Oriana Ikomo The Love I Had social release assets",
+        "layoutHint": "2-column-right"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/oriana/thumb-figma.png",
+      "alt": "Oriana Ikomo Works thumbnail"
+    }
+  },
+  "hockney": {
+    "title": "Hockney by Bike: Yorkshire Edition",
+    "role": "book design",
+    "year": "2022",
+    "indexYear": "2022",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/hockney-by-bike-yorkshire-edition",
+    "creditText": "Hockney by Bike: Yorkshire Edition, book design — together with Ward Vossaert",
+    "collaborators": [
+      {
+        "name": "Ward Vossaert",
+        "role": "Collaborator",
+        "url": "https://www.instagram.com/wurd_ex/?hl=nl"
+      }
+    ],
+    "statementHtml": "Hockney by Bike: Yorkshire Edition is a travel book for cycling enthusiasts that guides you through Hockney’s ravishing landscapes. The book offers real life vs. painting comparisons with additional information. Choose your preferred season/route and explore the Yorkshire wolds using the dedicated 7-colour RISO printed foldable map or use the app prototype to help you navigate the Yorkshire wolds whilst providing information about the paintings on route. In collaboration with <a href=\"https://www.instagram.com/wurd_ex/?hl=nl\" target=\"_blank\" rel=\"noreferrer\">Ward Vossaert</a>.",
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/hero.jpg",
+        "alt": "Hockney by Bike: Yorkshire Edition book spread hero",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/01-cover.jpg",
+        "alt": "Hockney by Bike front cover",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/02-riso.jpg",
+        "alt": "Hockney by Bike 7-colour RISO printed map detail",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/03-summer-map.jpg",
+        "alt": "Hockney by Bike summer route foldable map",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/04-app.jpg",
+        "alt": "Hockney by Bike navigation app prototype",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/05-back-cover.jpg",
+        "alt": "Hockney by Bike back cover",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/hockney/06-book-animation.mp4",
+        "alt": "Hockney by Bike book flip-through animation",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/hockney/07-full-scan.jpg",
+        "alt": "Hockney by Bike full map scan",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/hockney/08-map-animation.mp4",
+        "alt": "Hockney by Bike foldable map animation",
+        "layoutHint": "full-width"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/hockney/thumb-figma.png",
+      "alt": "Hockney By Bike Works thumbnail"
+    }
+  },
+  "macreidex": {
+    "title": "MacReidex",
+    "role": "editorial design",
+    "year": "2022",
+    "indexYear": "2021",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/macreidex",
+    "creditText": "MacReidex, editorial design — together with Ward Vossaert",
+    "collaborators": [
+      {
+        "name": "Ward Vossaert",
+        "role": "Collaborator",
+        "url": "https://www.instagram.com/wurd_ex/?hl=nl"
+      }
+    ],
+    "statementHtml": "“The capsule is a sheath or membrane that encloses an organ or other structure, often taking on a cylindrical shape.” Building on this definition, we dove into the broader context of the word capsule. This magazine explores its rich and multifaceted meaning, aiming to capture the peculiar nature of this everyday object and immerse the reader in its vastness. This project was a school assignment, created in collaboration with <a href=\"https://www.instagram.com/wurd_ex/?hl=nl\" target=\"_blank\" rel=\"noreferrer\">Ward Vossaert</a>, and was inspired by the concept of MacGuffin magazine, where ordinary objects are examined through a new, unexpected lens.",
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/macreidex/hero.jpg",
+        "alt": "MacReidex capsule magazine hero spread",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/macreidex/01-animation.mp4",
+        "alt": "MacReidex editorial animation",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/macreidex/02-spread4.jpg",
+        "alt": "MacReidex magazine spread 4",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/macreidex/03-animation-rotation.mp4",
+        "alt": "MacReidex rotating capsule animation",
+        "layoutHint": "2-column-right"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/macreidex/04-spread2.jpg",
+        "alt": "MacReidex magazine spread 2",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/macreidex/05-spread3.jpg",
+        "alt": "MacReidex magazine spread 3",
+        "layoutHint": "full-width"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/macreidex/06-spread1.jpg",
+        "alt": "MacReidex magazine spread 1",
+        "layoutHint": "full-width"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/macreidex/thumb-figma.png",
+      "alt": "Macreidex Works thumbnail"
+    }
+  },
+  "designers": {
+    "title": "Designers in Residence Kortrijk",
+    "role": "motion design",
+    "year": "2022",
+    "indexYear": "2021",
+    "sourceUrl": "https://www.davidadeyemo.be/projects/designers-in-residence-kortrijk",
+    "creditText": "Designers in Residence Kortrijk, motion design — together with Corbin Mahieu",
+    "collaborators": [
+      {
+        "name": "Corbin Mahieu",
+        "role": "Collaborator",
+        "url": "https://www.instagram.com/corbinmahieu/"
+      }
+    ],
+    "statementHtml": "Animation assets created for the Designregio Kortrijk open call “The Future of the Daily” together with <a href=\"https://www.instagram.com/corbinmahieu/\" target=\"_blank\" rel=\"noreferrer\">Corbin Mahieu</a>. Designers in Residence Kortrijk is an initiative of Designregio Kortrijk, platform for creativity, innovation and entrepreneurship for the region Kortrijk in Belgium. This year’s Designers in Residence program will focus on the daily.",
+    "media": [
+      {
+        "type": "img",
+        "src": "assets/projects/designers/hero.jpg",
+        "mobileSrc": "assets/projects/designers/hero-mobile.jpg",
+        "alt": "Designers in Residence Kortrijk open call landscape artwork",
+        "layoutHint": "hero"
+      },
+      {
+        "type": "video",
+        "src": "assets/projects/designers/01-animation.mp4",
+        "alt": "Designers in Residence Kortrijk vertical motion animation",
+        "layoutHint": "2-column-left"
+      },
+      {
+        "type": "img",
+        "src": "assets/projects/designers/02-social.jpg",
+        "alt": "Designers in Residence Kortrijk social media graphic",
+        "layoutHint": "2-column-right"
+      }
+    ],
+    "thumb": {
+      "type": "img",
+      "src": "assets/projects/designers/thumb-figma.png",
+      "alt": "Designers in Residence Works thumbnail"
+    }
+  }
+}
