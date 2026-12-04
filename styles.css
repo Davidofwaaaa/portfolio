@@ -5,13 +5,13 @@
   --v: min(calc(100vw / var(--frame-w)), calc(100dvh / var(--frame-h)));
   --grid-margin: calc(16 * var(--u));
   --grid-gutter: calc(10 * var(--u));
-  --text-sm: clamp(10.5px, calc(14 * var(--u)), 18px);
+  --text-sm: clamp(11.55px, calc(15.4 * var(--u)), 19.8px);
   /* Shared UI chrome size: top nav + project meta/captions */
   --type-nav: var(--text-sm);
-  --leading-head: clamp(14px, calc(19 * var(--u)), 24px);
-  --leading-list: clamp(12px, calc(16 * var(--u)), 21px);
-  --leading-info-list: clamp(11px, calc(14.5 * var(--u)), 19px);
-  --leading-lecture: clamp(11.5px, calc(15 * var(--u)), 20px);
+  --leading-head: clamp(15.4px, calc(20.9 * var(--u)), 26.4px);
+  --leading-list: clamp(13.2px, calc(17.6 * var(--u)), 23.1px);
+  --leading-info-list: clamp(12.1px, calc(15.95 * var(--u)), 20.9px);
+  --leading-lecture: clamp(12.65px, calc(16.5 * var(--u)), 22px);
   --bg: #000000;
   --ink: #ffffff;
   --ink-muted: rgba(255, 255, 255, 0.5);
@@ -541,7 +541,6 @@ video {
   align-items: flex-start;
   gap: 0;
   font-size: var(--type-nav);
-  line-height: var(--leading-head);
   letter-spacing: -0.02em;
   white-space: nowrap;
 }
@@ -554,10 +553,14 @@ video {
   max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
+  line-height: 1;
 }
 
 .caption-year {
   flex: none;
+  line-height: 1;
+  /* Pull year snug under title (screenshot-tight) */
+  margin-top: -0.12em;
 }
 
 .muted {
@@ -1146,7 +1149,7 @@ video {
 
 @media (max-width: 1340px) and (min-width: 821px) {
   .clock-group {
-    font-size: calc(13.2 * var(--u));
+    font-size: calc(14.52 * var(--u));
   }
 }
 
@@ -1154,11 +1157,11 @@ video {
   :root {
     --grid-margin: 16px;
     --grid-gutter: 8px;
-    --text-sm: 12px;
-    --leading-head: 17px;
-    --leading-list: 15px;
-    --leading-info-list: 13px;
-    --leading-lecture: 15px;
+    --text-sm: 13.2px;
+    --leading-head: 18.7px;
+    --leading-list: 16.5px;
+    --leading-info-list: 14.3px;
+    --leading-lecture: 16.5px;
   }
 
   .topbar {
