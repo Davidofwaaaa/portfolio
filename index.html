@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" id="theme-color" />
+    <title>David Adeyemo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site" data-view="works" data-info="closed" data-theme="dark" data-intro="pending">
+      <div class="intro-stage" id="intro-stage" hidden aria-hidden="true">
+        <div class="intro-mark" id="intro-mark">
+          <video
+            id="intro-video"
+            class="intro-video"
+            muted
+            playsinline
+            preload="auto"
+            poster="assets/comp3-last.png"
+            aria-hidden="true"
+          >
+            <source src="assets/comp3.mov" type='video/quicktime; codecs="hvc1"' />
+            <source src="assets/comp3.mov" type="video/mp4; codecs=hvc1" />
+            <source src="assets/comp3.webm" type="video/webm; codecs=vp9" />
+          </video>
+          <img class="intro-freeze" id="intro-freeze" src="assets/comp3-last.png" alt="" hidden />
+        </div>
+      </div>
+
+      <header class="topbar" id="topbar">
+        <button type="button" class="brand" id="brand-btn" aria-label="Return to Works">
+          <img src="assets/comp3-last.png" alt="" />
+        </button>
+
+        <div class="grid-20 topbar-grid">
+          <nav class="nav-group" aria-label="Primary">
+            <button type="button" class="nav-work" id="nav-work">Work</button>
+            <button type="button" class="nav-info" id="nav-info" aria-expanded="false" aria-controls="info-overlay">Info</button>
+          </nav>
+
+          <div class="clock-group" id="local-clock">
+            <span class="clock-text">Brussels, BE <time>00:11:12</time></span>
+            <div class="theme-toggle" role="group" aria-label="Color theme">
+              <button
+                type="button"
+                class="theme-swatch theme-swatch-dark"
+                data-theme-choice="dark"
+                aria-label="Dark mode"
+                aria-pressed="true"
+              ></button>
+              <button
+                type="button"
+                class="theme-swatch theme-swatch-light"
+                data-theme-choice="light"
+                aria-label="Light mode"
+                aria-pressed="false"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="project-sticky-nav grid-20" id="project-sticky-nav" hidden aria-hidden="true">
+        <button type="button" class="project-prev" id="project-prev-dock">
+          <span>Previous</span>
+          <span class="project-nav-mark is-prev" aria-hidden="true">
+            <img src="assets/project-shelter/diamond.svg" width="5.65685" height="5.65685" alt="" />
+          </span>
+        </button>
+        <button type="button" class="project-next" id="project-next-dock">
+          <span>Next project</span>
+          <span class="project-nav-mark is-next" aria-hidden="true">
+            <img src="assets/project-shelter/diamond.svg" width="5.65685" height="5.65685" alt="" />
+          </span>
+        </button>
+      </div>
+
+      <main class="view-works" id="view-works">
+        <div class="rail-stage">
+          <div class="rail" id="rail" tabindex="0" aria-label="Selected works">
+            <!-- Populated at runtime from projects-content.json -->
+          </div>
+        </div>
+
+        <footer class="works-footer grid-20">
+          <p class="social-links">
+            <a href="mailto:hello@davidadeyemo.be">Mail</a>,
+            <a href="https://www.instagram.com/davidadeyemo" target="_blank" rel="noreferrer">Instagram</a>,
+            <a href="https://www.linkedin.com/in/davidadeyemo" target="_blank" rel="noreferrer">Linkedin</a>
+          </p>
+          <p class="bio-text">
+            Freelance graphic designer and art director based in Brussels, specialised in visual identities. At the intersection of culture, technology, and brand.
+          </p>
+        </footer>
+      </main>
+
+      <article class="view-project" id="view-project" hidden>
+        <div class="project-hero" id="project-hero"></div>
+
+        <div class="project-sheet" id="project-sheet">
+          <div class="project-nav-sentinel" id="project-nav-sentinel" aria-hidden="true"></div>
+
+          <div class="project-meta grid-20" id="project-meta">
+            <p class="project-meta-title" id="project-meta-title">
+              <span class="project-name"></span><span class="project-role"></span>
+            </p>
+            <p class="project-meta-year" id="project-meta-year"></p>
+            <div class="project-collaborators" id="project-collaborators" hidden>
+              <button
+                type="button"
+                class="project-collaborators-toggle"
+                id="project-collaborators-toggle"
+                aria-expanded="false"
+                aria-controls="project-collaborators-list"
+              >
+                <span>Collaborators</span>
+                <span class="project-nav-mark is-down" aria-hidden="true">
+                  <img src="assets/project-shelter/diamond.svg" width="5.65685" height="5.65685" alt="" />
+                </span>
+              </button>
+              <ul class="project-collaborators-list" id="project-collaborators-list" hidden></ul>
+            </div>
+            <button type="button" class="project-prev" id="project-prev">
+              <span>Previous</span>
+              <span class="project-nav-mark is-prev" aria-hidden="true">
+                <img src="assets/project-shelter/diamond.svg" width="5.65685" height="5.65685" alt="" />
+              </span>
+            </button>
+            <button type="button" class="project-next" id="project-next">
+              <span>Next project</span>
+              <span class="project-nav-mark is-next" aria-hidden="true">
+                <img src="assets/project-shelter/diamond.svg" width="5.65685" height="5.65685" alt="" />
+              </span>
+            </button>
+          </div>
+
+          <div class="project-body" id="project-body">
+            <div class="project-statement grid-20">
+              <p id="project-statement-text"></p>
+            </div>
+
+            <div class="project-gallery" id="project-gallery"></div>
+          </div>
+
+          <footer class="project-footer grid-20">
+            <p class="social-links">
+              <a href="mailto:hello@davidadeyemo.be">Mail</a>,
+              <a href="https://www.instagram.com/davidadeyemo" target="_blank" rel="noreferrer">Instagram</a>,
+              <a href="https://www.linkedin.com/in/davidadeyemo" target="_blank" rel="noreferrer">Linkedin</a>
+            </p>
+          </footer>
+        </div>
+      </article>
+
+      <aside class="info-overlay" id="info-overlay" aria-label="Info" aria-hidden="true">
+        <div class="info-grid grid-20" id="info-grid">
+          <section class="info-col info-col-experience">
+            <div class="info-section">
+              <h2>Experience</h2>
+              <ul>
+                <li>terrain</li>
+                <li>Mutant</li>
+                <li>Coast</li>
+                <li>Base Design</li>
+              </ul>
+            </div>
+
+            <div class="info-section info-section-clients">
+              <h2>Selected clients</h2>
+              <ul>
+                <li>KVS</li>
+                <li>KOMONO</li>
+                <li>Club Maté</li>
+                <li>Komiyama Books</li>
+                <li>Shelter</li>
+                <li>Vormen</li>
+                <li>Moodfamily</li>
+                <li>Arnaud Eubelen</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="info-col info-col-features">
+            <div class="info-section">
+              <h2>Features</h2>
+              <ul>
+                <li>6TM Magazine</li>
+                <li>Rawartstudio</li>
+                <li>Helvetica Poster</li>
+                <li>Adressmagazine</li>
+                <li>Helvetica Poster</li>
+                <li>Rawartstudio</li>
+                <li>Projektmono</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="info-col info-col-lectures">
+            <div class="info-section">
+              <h2>Lectures</h2>
+              <div class="lecture-row">
+                <p class="lecture-title">Motion In Branding, 3BA Visual Design, Luca School of Arts</p>
+                <p class="lecture-year">2026</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <footer class="info-footer grid-20" id="info-footer">
+          <p class="social-links">
+            <a href="mailto:hello@davidadeyemo.be">Mail</a>,
+            <a href="https://www.instagram.com/davidadeyemo" target="_blank" rel="noreferrer">Instagram</a>,
+            <a href="https://www.linkedin.com/in/davidadeyemo" target="_blank" rel="noreferrer">Linkedin</a>
+          </p>
+          <p class="bio-text">
+            Freelance graphic designer and art director based in Brussels, specialised in visual identities. At the intersection of culture, technology, and brand.
+          </p>
+        </footer>
+      </aside>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
