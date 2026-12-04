@@ -35,9 +35,9 @@ let projectNavStuck = false;
 
 const PROJECTS_CONTENT_URL = "projects-content.json";
 const PROJECT_SLUGS = [
-  "scope",
-  "club-mate",
   "kvs",
+  "club-mate",
+  "scope",
   "komono",
   "moodfamily",
   "komorebi",
@@ -60,10 +60,10 @@ const WORKS_THUMB_HEIGHT = 638;
 const THUMB_ASPECT = {
   moodfamily: 483 / 633,
   komono: 507 / 634,
-  scope: 486 / 655,
+  scope: 1781 / 2400,
   komorebi: 464 / 636,
   "club-mate": 401 / 576,
-  kvs: 547 / 818,
+  kvs: 1607 / 2400,
   kalei: 506 / 634,
   mesence: 477 / 637,
   priscilla: 488 / 635,

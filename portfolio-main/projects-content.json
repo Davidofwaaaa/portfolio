@@ -9,13 +9,13 @@
     "statementHtml": "",
     "thumb": {
       "type": "img",
-      "src": "assets/projects/kvs/thumb.png",
+      "src": "assets/projects/kvs/thumb.jpg",
       "alt": "KVS Works thumbnail"
     },
     "media": [
       {
         "type": "img",
-        "src": "assets/projects/kvs/thumb.png",
+        "src": "assets/projects/kvs/thumb.jpg",
         "alt": "KVS hero",
         "layoutHint": "hero"
       }
@@ -75,13 +75,13 @@
     "statementHtml": "",
     "thumb": {
       "type": "img",
-      "src": "assets/projects/scope/thumb-onishi.png",
+      "src": "assets/projects/scope/thumb-onishi.jpg",
       "alt": "SCOPE: Yosuke Onishi Works thumbnail"
     },
     "media": [
       {
         "type": "img",
-        "src": "assets/projects/scope/thumb-onishi.png",
+        "src": "assets/projects/scope/thumb-onishi.jpg",
         "alt": "SCOPE: Yosuke Onishi hero",
         "layoutHint": "hero"
       }
